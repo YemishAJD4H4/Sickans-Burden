@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://1jxd6qa2ykw"]
+
+[ext_resource type="Texture2D" uid="uid://by5kdvhe5tw02" path="res://Assets/Map/oak_woods_v1.0/decorations/lamp.png" id="1_5vngr"]
+[ext_resource type="Texture2D" uid="uid://blr8ypgg5lo7y" path="res://Assets/Map/oak_woods_v1.0/decorations/light.png" id="2_xtpkl"]
+
+[node name="Lamp" type="Sprite2D"]
+texture_filter = 1
+texture = ExtResource("1_5vngr")
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+position = Vector2(-8, 7)
+scale = Vector2(0.43573895, 0.27759948)
+texture = ExtResource("2_xtpkl")
+texture_scale = 0.41

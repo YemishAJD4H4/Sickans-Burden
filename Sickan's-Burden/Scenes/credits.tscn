@@ -1,0 +1,51 @@
+[gd_scene load_steps=5 format=3 uid="uid://d2y6gp41thfdo"]
+
+[ext_resource type="Script" uid="uid://ov6m6odclvel" path="res://Scripts/Credits.cs" id="1_ccovl"]
+[ext_resource type="Texture2D" uid="uid://bcqm0yhi4b3qr" path="res://Font/Screenshot 2025-11-02 225530.png" id="1_gryuy"]
+[ext_resource type="FontFile" uid="uid://bpibmtwchv45k" path="res://Font/ByteBounce.ttf" id="2_ccovl"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_1bamb"]
+font = ExtResource("2_ccovl")
+font_color = Color(0, 0.3647059, 0.6627451, 1)
+
+[node name="Credits" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ccovl")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+z_index = -1
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 647.0
+mouse_filter = 2
+texture = ExtResource("1_gryuy")
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 2.9999998
+offset_top = 118.0
+offset_right = 403.0
+offset_bottom = 199.0
+scale = Vector2(2.8876328, 3.8658867)
+text = "Art: 
+	Player art: mattz_21 & ( Shoutout to Carl \"McTouzi\" )
+	Enemy art: Jesse M
+Map and decorations: Brullov
+
+Lead Developer & Author: SICKAN"
+label_settings = SubResource("LabelSettings_1bamb")
+
+[node name="BackToTheMenu" type="Button" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 44.0
+offset_right = 162.0612
+offset_bottom = 75.0
+scale = Vector2(1.1502029, 1.4932003)
+text = "Back to the menu"

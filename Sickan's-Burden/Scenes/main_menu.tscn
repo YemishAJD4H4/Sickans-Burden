@@ -1,0 +1,52 @@
+[gd_scene load_steps=5 format=3 uid="uid://cs2peku5y1oey"]
+
+[ext_resource type="Script" uid="uid://dkcakj6wtds4k" path="res://Scripts/MainMenu.cs" id="1_1ehe0"]
+[ext_resource type="FontFile" uid="uid://bpibmtwchv45k" path="res://Font/ByteBounce.ttf" id="1_48xlc"]
+[ext_resource type="Texture2D" uid="uid://bcqm0yhi4b3qr" path="res://Font/Screenshot 2025-11-02 225530.png" id="2_1ehe0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ce3w2"]
+font = ExtResource("1_48xlc")
+font_size = 100
+font_color = Color(0.8745098, 0.9098039, 0, 1)
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1ehe0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Sickan's Burden"
+label_settings = SubResource("LabelSettings_ce3w2")
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+action_mode = 0
+text = "Start"
+
+[node name="CreditsButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Credits"
+
+[node name="QuitButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Quit"
+
+[node name="TextureRect" type="TextureRect" parent="."]
+z_index = -1
+texture_filter = 1
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 645.0
+mouse_filter = 2
+texture = ExtResource("2_1ehe0")

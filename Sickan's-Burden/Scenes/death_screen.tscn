@@ -1,0 +1,71 @@
+[gd_scene load_steps=7 format=3 uid="uid://bns32ygcjkej5"]
+
+[ext_resource type="Script" uid="uid://chjnrlb1xstwa" path="res://Scripts/DeathScreen.cs" id="1_tpvs2"]
+[ext_resource type="Texture2D" uid="uid://bcqm0yhi4b3qr" path="res://Font/Screenshot 2025-11-02 225530.png" id="1_vb6s7"]
+[ext_resource type="FontFile" uid="uid://bpibmtwchv45k" path="res://Font/ByteBounce.ttf" id="2_tpvs2"]
+[ext_resource type="Script" uid="uid://csch1th6t33kq" path="res://Scripts/PreviousRoundLabel.cs" id="3_amiou"]
+[ext_resource type="Script" uid="uid://biqsivakc28bm" path="res://Scripts/HighScoreLabel.cs" id="4_vb6s7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_avkmx"]
+font = ExtResource("2_tpvs2")
+font_color = Color(0.9443902, 0.028716827, 0.21771821, 1)
+
+[node name="DeathScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tpvs2")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+modulate = Color(0.39558047, 0.2706802, 0.25605503, 1)
+z_index = -1
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 647.0
+mouse_filter = 2
+texture = ExtResource("1_vb6s7")
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 498.99997
+offset_top = 122.99999
+offset_right = 551.29193
+offset_bottom = 135.93362
+scale = Vector2(2.8876328, 3.8658867)
+text = "You Died"
+label_settings = SubResource("LabelSettings_avkmx")
+
+[node name="ScoreLabels" type="StaticBody2D" parent="."]
+z_index = 6
+texture_filter = 1
+position = Vector2(415.69678, -1190.2673)
+scale = Vector2(2.8876328, 3.8658867)
+
+[node name="PreviousRoundLabel" type="RichTextLabel" parent="ScoreLabels"]
+offset_left = -11.214844
+offset_top = 363.50452
+offset_right = 196.78516
+offset_bottom = 403.50452
+text = "SCORE: 999999"
+script = ExtResource("3_amiou")
+
+[node name="HighScoreLabel" type="RichTextLabel" parent="ScoreLabels"]
+offset_left = -36.60328
+offset_top = 382.07404
+offset_right = 182.39673
+offset_bottom = 422.07404
+text = "HIGH SCORE: 999999"
+script = ExtResource("4_vb6s7")
+
+[node name="BackToTheMenu" type="Button" parent="."]
+layout_mode = 0
+offset_left = 474.00003
+offset_top = 422.00003
+offset_right = 620.0612
+offset_bottom = 453.00003
+scale = Vector2(1.1502029, 1.4932003)
+text = "Back to the menu"
